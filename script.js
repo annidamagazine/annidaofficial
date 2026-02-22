@@ -31,7 +31,7 @@ typeWriter();
 
 
     //countdown time produksi
-const countdownDate = new Date("Feb 2, 2026 00:00:00").getTime();
+const countdownDate = new Date("Feb 27, 2026 00:00:00").getTime();
 
 const timer = setInterval(() => {
 const now = new Date().getTime();
