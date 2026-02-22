@@ -16,7 +16,7 @@ body {
 
         /* Header */
 header {
-    position: sticky;
+    position: relative;
     top: 0;
     background-color: #0a192f;
     padding: 1rem 2rem;
